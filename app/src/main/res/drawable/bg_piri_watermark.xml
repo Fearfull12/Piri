@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Piri Reis 1513 Dünya Haritası & 16 Yönlü Portolan Pusula Gülü Filigranı -->
+
+    <!-- Portolan Kerteriz Çizgileri (Rhumb Lines) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M100,4L100,196 M4,100L196,100 M22,22L178,178 M178,22L22,178"
+        android:strokeWidth="1.2"
+        android:strokeColor="#221E3A8A" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M100,100L192,62 M100,100L192,138 M100,100L8,62 M100,100L8,138 M100,100L62,8 M100,100L138,8 M100,100L62,192 M100,100L138,192"
+        android:strokeWidth="0.9"
+        android:strokeColor="#1A1E3A8A" />
+
+    <!-- Dış Usturlap ve Enlem Derece Çemberleri -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M100,100m-92,0a92,92 0,1 1,184 0a92,92 0,1 1,-184 0"
+        android:strokeWidth="2.4"
+        android:strokeColor="#2E1E3A8A" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M100,100m-84,0a84,84 0,1 1,168 0a84,84 0,1 1,-168 0"
+        android:strokeWidth="1.4"
+        android:strokeColor="#26D97706" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M100,100m-68,0a68,68 0,1 1,136 0a68,68 0,1 1,-136 0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#221E3A8A" />
+
+    <!-- Piri Reis Haritası Kıyı Kıvrımları Silüeti -->
+    <path
+        android:fillColor="#12D97706"
+        android:pathData="M34,82 C48,74 58,86 72,78 C86,70 94,56 112,62 C128,67 144,58 164,68 C158,108 134,142 100,156 C66,142 40,114 34,82 Z" />
+
+    <!-- Piri Güven Kalkanı Konturu -->
+    <path
+        android:fillColor="#121E3A8A"
+        android:pathData="M100,26L46,48V89C46,126 69,158 100,170C131,158 154,126 154,89V48L100,26Z"
+        android:strokeWidth="3.0"
+        android:strokeColor="#361E3A8A" />
+
+    <!-- 8 Köşeli Piri Reis Rüzgar Gülü Ara Yönler -->
+    <path
+        android:fillColor="#2BD97706"
+        android:pathData="M100,100 L88,92 L66,66 L92,88 Z" />
+    <path
+        android:fillColor="#2BD97706"
+        android:pathData="M100,100 L108,88 L134,66 L112,92 Z" />
+    <path
+        android:fillColor="#2BD97706"
+        android:pathData="M100,100 L112,108 L134,134 L108,112 Z" />
+    <path
+        android:fillColor="#2BD97706"
+        android:pathData="M100,100 L92,112 L66,134 L88,108 Z" />
+
+    <!-- Ana Pusula İbreleri (Kuzey-Güney-Doğu-Batı) -->
+    <path
+        android:fillColor="#301E3A8A"
+        android:pathData="M44,100 L88,89 L100,100 L88,111 Z" />
+    <path
+        android:fillColor="#301E3A8A"
+        android:pathData="M156,100 L112,89 L100,100 L112,111 Z" />
+    <path
+        android:fillColor="#331E3A8A"
+        android:pathData="M100,158 L89,112 L100,100 L111,112 Z" />
+    <path
+        android:fillColor="#36DC2626"
+        android:pathData="M100,38 L89,88 L100,100 L111,88 Z" />
+
+    <!-- Merkez Usturlap Halkası -->
+    <path
+        android:fillColor="#38D97706"
+        android:pathData="M100,100m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+</vector>

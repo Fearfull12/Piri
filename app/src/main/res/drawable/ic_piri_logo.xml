@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="38dp"
+    android:height="38dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Piri Reis Deniz Haritası Dış Yuvarlatılmış Rozet (Derin Okyanus Laciverti) -->
+    <path
+        android:fillColor="#0F2952"
+        android:pathData="M54,6L14,23V53C14,80 31,102 54,106C77,102 94,80 94,53V23L54,6Z" />
+
+    <!-- Altın Harita Çerçevesi -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,11L19,26V53C19,76.5 34,96 54,100.5C74,96 89,76.5 89,53V26L54,11Z" />
+
+    <!-- Parşömen Harita Zemini -->
+    <path
+        android:fillColor="#FFFBEB"
+        android:pathData="M54,16L24,29V53C24,73.5 36.8,90.5 54,95C71.2,90.5 84,73.5 84,53V29L54,16Z" />
+
+    <!-- Piri Reis Haritası Kıyı Hattı Detayı -->
+    <path
+        android:fillColor="#26D97706"
+        android:pathData="M24,38 C32,35 38,41 44,37 C50,33 55,27 63,30 C71,33 77,29 84,34 V53 C84,73.5 71.2,90.5 54,95 C36.8,90.5 24,73.5 24,53 Z" />
+
+    <!-- Usturlap Pusula Halkası -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"
+        android:strokeWidth="2.4"
+        android:strokeColor="#D97706" />
+
+    <!-- 8 Köşeli Rüzgar Gülü Ara Yönler -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,54 L47,50 L37,37 L50,47 Z" />
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M54,54 L58,47 L71,37 L61,50 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,54 L61,58 L71,71 L58,61 Z" />
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M54,54 L50,61 L37,71 L47,58 Z" />
+
+    <!-- Doğu-Batı-Güney Ana Pusula İbreleri -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M26,54 L48,48 L54,54 L48,60 Z" />
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M82,54 L60,48 L54,54 L60,60 Z" />
+    <path
+        android:fillColor="#0F2952"
+        android:pathData="M54,84 L48,60 L54,54 L60,60 Z" />
+
+    <!-- Kuzey Ana İbresi (Piri Reis Kırmızısı) -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M54,22 L48,48 L54,54 Z" />
+    <path
+        android:fillColor="#991B1B"
+        android:pathData="M54,22 L60,48 L54,54 Z" />
+
+    <!-- Merkez Nokta -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M54,54m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,54m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>

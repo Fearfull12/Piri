@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Güvenlik Açığı Bildirimi
+    url: https://github.com/Fearfull12/Piri/security/advisories/new
+    about: Güvenlik açıklarını lütfen herkese açık Issue yerine buradan özel olarak bildirin.
+  - name: Katkıda Bulunma Rehberi
+    url: https://github.com/Fearfull12/Piri/blob/main/CONTRIBUTING.md
+    about: Kurallar ve doğrulama gereksinimleri için rehberi okuyun.

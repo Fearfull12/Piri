@@ -1,0 +1,44 @@
+name: Hata Bildirimi (Bug Report)
+description: Uygulamada karşılaştığınız bir hatayı veya yanlış davranışı bildirin.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lütfen bir güvenlik açığı bildiriyorsanız **herkese açık issue açmayın**, [SECURITY.md](https://github.com/Fearfull12/Piri/blob/main/SECURITY.md) dosyasını takip edin.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Hatanın özeti
+      description: Sorunu kısaca açıklayın.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Tekrar üretme adımları
+      placeholder: |
+        1. Uygulamayı aç
+        2. '...' sekmesine dokun
+        3. '...' hatasını gör
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Beklenen davranış
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Cihaz ve Android sürümü
+      placeholder: "Örn: Samsung A54 — Android 15 (API 35)"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Ek bilgi / ekran görüntüsü
+      description: Varsa ekran görüntüsü veya log ekleyin (kişisel verilerinizi gizlemeyi unutmayın).

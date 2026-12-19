@@ -1,0 +1,47 @@
+name: Kurum / Banka / Numara Önerisi
+description: Eksik veya güncellenmesi gereken resmi bir kurum, banka ya da çağrı merkezi numarası önerin.
+title: "[Kurum/Numara]: "
+labels: ["enhancement", "verification-needed"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori
+      options:
+        - Resmi Devlet / Kamu Kurumu
+        - Resmi Banka
+        - Resmi Çağrı Merkezi Numarası
+        - Güvenlik Rehberi
+        - Mevcut Kayıt Güncelleme / Düzeltme
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Kurum veya banka adı
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: Resmi web sitesi (https://)
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: package_name
+    attributes:
+      label: Resmi Android paket adı (varsa)
+      placeholder: "Örn: tr.gov.turkiye.edevlet.kapisi"
+  - type: input
+    id: phone
+    attributes:
+      label: Resmi çağrı merkezi numarası (varsa)
+      placeholder: "Örn: 444 0 000"
+  - type: textarea
+    id: source
+    attributes:
+      label: Resmi doğrulama kaynağı
+      description: Bilginin alındığı resmi duyuru, iletişim sayfası veya Google Play bağlantısı.
+    validations:
+      required: true

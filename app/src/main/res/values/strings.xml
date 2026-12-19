@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Piri — Güvenli Rehber</string>
+    <string name="toolbar_title_main">Piri — Güvenli Rehber</string>
+    <string name="toolbar_title_banks">Resmi Bankalar</string>
+    <string name="info_banner_message">Tüm bağlantılar devletin ve bankaların resmi adresleridir. Şifrenizi ve SMS kodunuzu kimseyle paylaşmayın.</string>
+    <string name="section_services_title">Resmi Kurum ve Hizmetler</string>
+    <string name="section_banks_subtitle">İşlem yapmak istediğiniz resmi bankayı seçin:</string>
+    <string name="detail_steps_title">Nasıl Kullanılır? (Adım Adım)</string>
+    <string name="detail_warning_title">Dolandırıcılığa Karşı Uyarı</string>
+    <string name="btn_tts_listen">Sesli Dinle</string>
+    <string name="btn_tts_stop">Sesli Okumayı Durdur</string>
+    <string name="btn_go_official_site">Resmi Siteye Güvenle Git</string>
+    <string name="btn_open_banks_list">Resmi Bankaları Gör</string>
+    <string name="cd_back_button">Geri Dön</string>
+    <string name="tts_not_available">Telefonunuzda Türkçe sesli okuma desteği bulunamadı.</string>
+    <string name="browser_open_error">İnternet tarayıcısı açılamadı.</string>
+</resources>

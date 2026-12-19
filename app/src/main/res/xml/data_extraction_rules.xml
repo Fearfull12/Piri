@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!-- Şifreli kasa verisi cihaza özel Android Keystore anahtarıyla korunduğu için bulut ve cihaz aktarımından hariç tutulur -->
+    <cloud-backup>
+        <exclude domain="sharedpref" path="piri_secure_vault_prefs.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="piri_secure_vault_prefs.xml" />
+    </device-transfer>
+</data-extraction-rules>

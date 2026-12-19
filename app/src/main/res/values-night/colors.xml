@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Apple iOS Grouped Karanlık Tema Renkleri -->
+    <color name="bg_app">#0B1120</color>
+    <color name="bg_card">#1E293B</color>
+    <color name="bg_search">#0F172A</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="border_card">#334155</color>
+    <color name="divider_subtle">#334155</color>
+    <color name="badge_surface">#0F172A</color>
+
+    <!-- Bilgi Kartı ve Güvenli Alan (Karanlık Mod) -->
+    <color name="info_banner_bg">#1E293B</color>
+    <color name="info_banner_icon_bg">#1E3A8A</color>
+    <color name="info_banner_stroke">#3B82F6</color>
+    <color name="info_banner_text">#F1F5F9</color>
+
+    <!-- Uyarı Kutusu Renkleri (Karanlık Mod) -->
+    <color name="warning_bg">#2A1215</color>
+    <color name="warning_stroke">#EF4444</color>
+    <color name="warning_title">#FCA5A5</color>
+    <color name="warning_text">#FEE2E2</color>
+
+    <!-- Numara Analiz Durum Kartları (Karanlık Mod) -->
+    <color name="status_safe_bg">#052E16</color>
+    <color name="status_safe_stroke">#22C55E</color>
+    <color name="status_safe_title">#86EFAC</color>
+    <color name="status_safe_text">#F0FDF4</color>
+
+    <color name="status_caution_bg">#2E1F05</color>
+    <color name="status_caution_stroke">#F59E0B</color>
+    <color name="status_caution_title">#FDE68A</color>
+    <color name="status_caution_text">#FEF3C7</color>
+
+    <!-- Buton Renkleri -->
+    <color name="btn_safe_green">#16A34A</color>
+    <color name="btn_secondary_navy">#2563EB</color>
+    <color name="btn_tts_blue">#0284C7</color>
+    <color name="btn_tts_stop_red">#EF4444</color>
+
+    <!-- Kurum Vurgu Renkleri -->
+    <color name="accent_edevlet">#EF4444</color>
+    <color name="accent_mhrs">#22C55E</color>
+    <color name="accent_enabiz">#06B6D4</color>
+    <color name="accent_sgk">#2563EB</color>
+    <color name="accent_ptt_hgs">#F59E0B</color>
+    <color name="accent_toki">#F97316</color>
+    <color name="accent_banks">#14B8A6</color>
+
+    <!-- Özel Üst Başlık ve Yüzen Hap (Floating Pill) Alt Bar Renkleri (Karanlık Mod) -->
+    <color name="header_gradient_start">#1E293B</color>
+    <color name="header_gradient_end">#0F172A</color>
+    <color name="header_logo_ring">#1E3A8A</color>
+    <color name="trust_chip_bg">#064E3B</color>
+    <color name="trust_chip_text">#6EE7B7</color>
+
+    <color name="nav_pill_bg">#1E293B</color>
+    <color name="nav_pill_stroke">#334155</color>
+    <color name="nav_tab_active_bg">#1E3A8A</color>
+    <color name="nav_tab_active_fg">#93C5FD</color>
+    <color name="nav_tab_inactive_fg">#94A3B8</color>
+    <color name="nav_vault_accent">#FBBF24</color>
+</resources>

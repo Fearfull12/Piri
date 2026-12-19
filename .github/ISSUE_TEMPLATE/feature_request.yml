@@ -1,0 +1,26 @@
+name: Özellik Önerisi
+description: Piri için yeni bir özellik veya iyileştirme fikri paylaşın.
+title: "[Özellik]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Hangi sorunu çözüyor?
+      description: Bu önerinin kullanıcılar için neden faydalı olacağını açıklayın.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Önerilen çözüm
+      description: Aklınızdaki davranışı veya tasarımı kısaca anlatın.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Gizlilik ve çevrimdışı ilke kontrolü
+      options:
+        - label: Bu özellik uygulamaya `INTERNET` izni, reklam veya analitik eklenmesini gerektirmiyor.
+          required: true

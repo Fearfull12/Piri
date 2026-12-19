@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Piri Reis Deniz Haritası: Derin Okyanus Laciverti & Turkuaz Gradyan -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#081C3A"
+                    android:offset="0.0" />
+                <item
+                    android:color="#133368"
+                    android:offset="0.52" />
+                <item
+                    android:color="#0D6E6E"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Piri Reis 1513 Haritası Kıyı Kıvrımları / Parşömen Kıtalar (Sol Üst ve Sağ Alt) -->
+    <path
+        android:fillColor="#26F59E0B"
+        android:pathData="M0,0 L42,0 C39,10 31,14 29,22 C27,31 35,37 30,46 C24,54 12,51 6,59 L0,64 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,0 C39,10 31,14 29,22 C27,31 35,37 30,46 C24,54 12,51 6,59 L0,64"
+        android:strokeWidth="1.2"
+        android:strokeColor="#66F59E0B" />
+
+    <path
+        android:fillColor="#26F59E0B"
+        android:pathData="M108,44 L101,51 C94,57 83,55 78,64 C73,73 80,82 74,91 C69,98 59,100 54,108 L108,108 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M108,44 L101,51 C94,57 83,55 78,64 C73,73 80,82 74,91 C69,98 59,100 54,108"
+        android:strokeWidth="1.2"
+        android:strokeColor="#66F59E0B" />
+
+    <!-- Piri Reis Portolan Kerteriz Çizgileri (16 Yönlü Rhumb Lines) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,0L54,108 M0,54L108,54 M0,0L108,108 M108,0L0,108"
+        android:strokeWidth="0.7"
+        android:strokeColor="#33FDE68A" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54L108,32 M54,54L108,76 M54,54L0,32 M54,54L0,76 M54,54L32,0 M54,54L76,0 M54,54L32,108 M54,54L76,108"
+        android:strokeWidth="0.5"
+        android:strokeColor="#22FDE68A" />
+
+    <!-- Harita Enlem / Boylam Derece Halkaları -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-44,0a44,44 0,1 1,88 0a44,44 0,1 1,-88 0"
+        android:strokeWidth="1.0"
+        android:strokeColor="#38FDE68A" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0"
+        android:strokeWidth="0.8"
+        android:strokeColor="#28FFFFFF" />
+</vector>

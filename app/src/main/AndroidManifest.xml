@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Cihazda resmi kurum, çok kullanılan hizmetler ve Türkiye'deki tüm banka uygulamalarının yüklü olup olmadığını kontrol etmek için -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="mailto" />
+        </intent>
+
+        <!-- Resmi Devlet ve Kamu Hizmet Uygulamaları -->
+        <package android:name="tr.gov.turkiye.edevlet.kapisi" />
+        <package android:name="tr.gov.saglik.mhrs" />
+        <package android:name="tr.gov.saglik.enabiz" />
+        <package android:name="tr.gov.ptt.hgs" />
+        <package android:name="tr.gov.gib.dijitalvergidaire" />
+        <package android:name="tr.gov.gib.ivd" />
+        <package android:name="tr.gov.adalet.uyapvatandas" />
+        <package android:name="tr.gov.egm.kades" />
+        <package android:name="tr.gov.tkgm.parselsorgu" />
+        <package android:name="tr.gov.iskur.mobil" />
+        <package android:name="tr.gov.tcdd.tasimacilik" />
+        <package android:name="tr.gov.epias.edevlet" />
+        <package android:name="com.pttkargo.mobile" />
+
+        <!-- Türkiye'de Çok Kullanılan İlan, Operatör ve Ulaşım Uygulamaları -->
+        <package android:name="com.sahibinden" />
+        <package android:name="com.turkcell.bip" />
+        <package android:name="com.ttech.android.onlineislem" />
+        <package android:name="com.vodafone.selfservis" />
+        <package android:name="com.avea.oim" />
+        <package android:name="com.turkishairlines.mobile" />
+        <package android:name="com.obilet.androidside" />
+
+        <!-- Türkiye'de Faaliyet Gösteren Resmi Banka Uygulamaları -->
+        <package android:name="com.ziraat.ziraatmobil" />
+        <package android:name="com.tmobtech.halkbank" />
+        <package android:name="com.halkbank.mobil" />
+        <package android:name="com.vakifbank.mobile" />
+        <package android:name="com.pozitron.iscep" />
+        <package android:name="com.garanti.cepsubesi" />
+        <package android:name="com.akbank.android.apps.akbank_direkt" />
+        <package android:name="com.ykb.android" />
+        <package android:name="com.finansbank.mobile.cepsube" />
+        <package android:name="com.finansbank.enpara" />
+        <package android:name="com.enpara.sirketim" />
+        <package android:name="com.tmob.denizbank" />
+        <package android:name="com.teb" />
+        <package android:name="com.ingbanktr.ingmobil" />
+        <package android:name="com.kuveytturk.mobil" />
+        <package android:name="com.albaraka.albarakamobil" />
+        <package android:name="com.tfkb" />
+        <package android:name="tr.com.ziraatkatilim.mobil" />
+        <package android:name="tr.com.vakifkatilim.mobil" />
+        <package android:name="com.emlakkatilim.mobil" />
+        <package android:name="com.fibabanka.mobile" />
+        <package android:name="com.magiclick.odeabank" />
+        <package android:name="tr.com.sekerbank.sekermobil" />
+        <package android:name="com.anadolubank.android" />
+        <package android:name="com.alternatifbank.mobil" />
+        <package android:name="com.burgan.on" />
+        <package android:name="com.burganbank.mobil" />
+        <package android:name="tr.com.hsbc.hsbcturkey" />
+        <package android:name="com.icbc.turkey.mobile" />
+        <package android:name="com.tombank.hadi" />
+        <package android:name="com.hayatfinans.mobile" />
+        <package android:name="com.colendi.bank" />
+        <package android:name="com.qyatirimbankasi.mobile" />
+        <package android:name="com.golden.global.mobile" />
+        <package android:name="com.aktifbank.npay" />
+        <package android:name="com.nurolbank.mobile" />
+        <package android:name="com.turkeximbank.mobile" />
+        <package android:name="tr.gov.ilbank.mobil" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Piri">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".BanksActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".GuidesActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".DetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".PhoneCheckActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".VaultActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+
+</manifest>
