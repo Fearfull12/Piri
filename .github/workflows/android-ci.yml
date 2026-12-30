@@ -46,7 +46,7 @@ jobs:
         run: ./gradlew assembleDebug --no-daemon
 
       - name: Upload Debug APK artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: piri-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
